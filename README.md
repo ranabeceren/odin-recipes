@@ -1,7 +1,7 @@
 # odin-recipes
 This project will allow me to practice my basic HTML skills such as creating; 
 - different sized headlines
-- pragtaphs
+- pragraphs
 - bold and italic text formats
 - lists
 - links and images.
